@@ -1,5 +1,14 @@
 # Super Mario Engine — 16-Bit x86 Real-Mode DOS Platformer
 
+<p>
+  <a href="https://github.com/dawood-jibran/Super-Mario-x86-ASM/actions/workflows/build.yml">
+    <img src="https://github.com/dawood-jibran/Super-Mario-x86-ASM/actions/workflows/build.yml/badge.svg" alt="Build Super Mario (NASM)" />
+  </a>
+  <img src="https://img.shields.io/badge/NASM-16--bit%20x86-blueviolet?logo=assemblyscript&logoColor=white" alt="NASM 16-bit x86" />
+  <img src="https://img.shields.io/badge/Platform-MS--DOS%20%2F%20DOSBox-orange" alt="MS-DOS / DOSBox" />
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" />
+</p>
+
 A complete side-scrolling platformer written from scratch in **16-bit x86 NASM Assembly** (`ORG 100h` `.COM` executable) for the **EL2003 — Computer Organization and Assembly Language (COAL)** semester project.
 
 The game runs in real-mode DOS (`80286+` instruction set) without any external libraries or C runtime—implementing its own VGA Mode 13h graphics driver, custom 20-color DAC palette, flicker-free 64 KB off-screen framebuffer, hardware keyboard and timer interrupt service routines (`INT 09h` & `INT 08h`), `8.8` fixed-point physics engine, enemy AI, interactive blocks, and multi-screen finite state machine.
