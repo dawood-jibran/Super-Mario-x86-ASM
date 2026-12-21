@@ -1,0 +1,18 @@
+# Compiled binaries
+*.com
+*.COM
+*.bin
+*.exe
+*.obj
+*.o
+*.lst
+*.map
+
+# Build output
+build/
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
