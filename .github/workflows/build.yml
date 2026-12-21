@@ -1,0 +1,27 @@
+name: Build Super Mario (NASM)
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install NASM
+        run: sudo apt-get update && sudo apt-get install -y nasm
+
+      - name: Assemble MARIO.COM
+        run: cd src && nasm -f bin -O2 mario.asm -o ../MARIO.COM
+
+      - name: Upload MARIO.COM artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MARIO-COM
+          path: MARIO.COM
