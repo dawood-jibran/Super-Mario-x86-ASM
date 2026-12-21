@@ -1,13 +1,13 @@
 # Super Mario Engine — 16-Bit x86 Real-Mode DOS Platformer
 
-&lt;p&gt;
-  &lt;a href=&quot;https://github.com/dawood-jibran/Super-Mario-x86-ASM/actions/workflows/build.yml&quot;&gt;
-    &lt;img src=&quot;https://github.com/dawood-jibran/Super-Mario-x86-ASM/actions/workflows/build.yml/badge.svg&quot; alt=&quot;Build Super Mario (NASM)&quot; /&gt;
-  &lt;/a&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/NASM-16--bit%20x86-blueviolet?logo=assemblyscript&amp;logoColor=white&quot; alt=&quot;NASM 16-bit x86&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Platform-MS--DOS%20%2F%20DOSBox-orange&quot; alt=&quot;MS-DOS / DOSBox&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/License-MIT-green.svg&quot; alt=&quot;License: MIT&quot; /&gt;
-&lt;/p&gt;
+<p>
+  <a href="https://github.com/dawood-jibran/Super-Mario-x86-ASM/actions/workflows/build.yml">;
+    <img src="https://github.com/dawood-jibran/Super-Mario-x86-ASM/actions/workflows/build.yml/badge.svg" alt="Build Super Mario (NASM)" />;
+  </a>
+  <img src="https://img.shields.io/badge/NASM-16--bit%20x86-blueviolet?logo=assemblyscript&logoColor=white" alt="NASM 16-bit x86" />
+  <img src="https://img.shields.io/badge/Platform-MS--DOS%20%2F%20DOSBox-orange" alt="MS-DOS / DOSBox" />
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" />
+</p>
 
 A complete side-scrolling **Super Mario** platformer written from scratch in **16-bit x86 NASM Assembly** (`ORG 100h` `.COM` executable) for the **EL-2003 — Computer Organization and Assembly Language (COAL)** semester project at **FAST-NUCES (Chiniot-Faisalabad Campus)**.
 
